@@ -1,0 +1,24 @@
+# dune build klotski_solve.exe
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location: /Users/zeynepgoktepe/.cache/dune/db
+# Workspace root: /Users/zeynepgoktepe/Desktop/Kodlama/CS_4/lab7
+# Auto-detected concurrency: 10
+# Dune context:
+#  { name = "default"
+#  ; kind = "default"
+#  ; profile = Dev
+#  ; merlin = true
+#  ; fdo_target_exe = None
+#  ; build_dir = In_build_dir "default"
+#  ; instrument_with = []
+#  }
+$ /Users/zeynepgoktepe/.opam/default/bin/ocamlc.opt -config > /var/folders/6v/g7z48mfn28bd49q3bw545rhh0000gn/T/dune_4f82d3_output
+$ (cd _build/default && /Users/zeynepgoktepe/.opam/default/bin/ocamlc.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -w A-40-67 -warn-error -A -g -bin-annot -bin-annot-occurrences -I .klotski_solve.eobjs/byte -I /Users/zeynepgoktepe/.opam/default/lib/ocaml/str -I .lab7.objs/byte -no-alias-deps -opaque -o .klotski_solve.eobjs/byte/dune__exe__Klotski_solve.cmi -c -intf klotski_solve.mli)
+$ (cd _build/default && /Users/zeynepgoktepe/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -w -49 -nopervasives -nostdlib -g -I .lab7.objs/byte -I .lab7.objs/native -cmi-file .lab7.objs/byte/lab7.cmi -no-alias-deps -opaque -o .lab7.objs/native/lab7.cmx -c -impl lab7.ml-gen)
+$ (cd _build/default && /Users/zeynepgoktepe/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -w A-40-67 -warn-error -A -g -I .lab7.objs/byte -I .lab7.objs/native -I /Users/zeynepgoktepe/.opam/default/lib/ocaml/str -cmi-file .lab7.objs/byte/lab7__Gsearch.cmi -no-alias-deps -opaque -open Lab7 -o .lab7.objs/native/lab7__Gsearch.cmx -c -impl gsearch.ml)
+$ (cd _build/default && /Users/zeynepgoktepe/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -w A-40-67 -warn-error -A -g -I .lab7.objs/byte -I .lab7.objs/native -I /Users/zeynepgoktepe/.opam/default/lib/ocaml/str -cmi-file .lab7.objs/byte/lab7__Klotski_boards.cmi -no-alias-deps -opaque -open Lab7 -o .lab7.objs/native/lab7__Klotski_boards.cmx -c -impl klotski_boards.ml)
+$ (cd _build/default && /Users/zeynepgoktepe/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -w A-40-67 -warn-error -A -g -I .klotski_solve.eobjs/byte -I .klotski_solve.eobjs/native -I /Users/zeynepgoktepe/.opam/default/lib/ocaml/str -I .lab7.objs/byte -I .lab7.objs/native -cmi-file .klotski_solve.eobjs/byte/dune__exe__Klotski_solve.cmi -no-alias-deps -opaque -o .klotski_solve.eobjs/native/dune__exe__Klotski_solve.cmx -c -impl klotski_solve.ml)
+$ (cd _build/default && /Users/zeynepgoktepe/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -w A-40-67 -warn-error -A -g -I .lab7.objs/byte -I .lab7.objs/native -I /Users/zeynepgoktepe/.opam/default/lib/ocaml/str -cmi-file .lab7.objs/byte/lab7__Klotski.cmi -no-alias-deps -opaque -open Lab7 -o .lab7.objs/native/lab7__Klotski.cmx -c -impl klotski.ml)
+$ (cd _build/default && /Users/zeynepgoktepe/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -w A-40-67 -warn-error -A -g -a -o lab7.cmxa .lab7.objs/native/lab7.cmx .lab7.objs/native/lab7__Klotski_boards.cmx .lab7.objs/native/lab7__Klotski.cmx .lab7.objs/native/lab7__Gsearch.cmx)
+$ (cd _build/default && /Users/zeynepgoktepe/.opam/default/bin/ocamlopt.opt -w @1..3@5..28@31..39@43@46..47@49..57@61..62@67@69-40 -strict-sequence -strict-formats -short-paths -keep-locs -w A-40-67 -warn-error -A -g -o klotski_solve.exe /Users/zeynepgoktepe/.opam/default/lib/ocaml/str/str.cmxa lab7.cmxa .klotski_solve.eobjs/native/dune__exe__Klotski_solve.cmx)
